@@ -83,7 +83,6 @@
 (setq confirm-kill-emacs 'y-or-n-p)
 (setq debug-on-error t)
 (fset 'yes-or-no-p 'y-or-n-p)
-(menu-bar-mode -1)
 (save-place-mode 1)
 (setq custom-file (locate-user-emacs-file "tmp/custom.el"))
 (setq recentf-auto-cleanup 'never)
