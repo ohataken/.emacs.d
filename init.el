@@ -91,4 +91,4 @@
 (setq-default indent-tabs-mode nil)
 (setq-default tab-width 2)
 (setq-default truncate-lines t)
-(setq-default inhibit-startup-screen t)
+(setq inhibit-startup-screen t)
