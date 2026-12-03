@@ -54,15 +54,15 @@
   :init
   (setq magit-display-buffer-function #'magit-display-buffer-fullframe-status-v1))
 
+(use-package dracula-theme
+  :config
+  (load-theme 'dracula t))
+
 (use-package smart-mode-line
   :config
   (setq sml/theme 'respectful)
   (setq sml/no-confirm-load-theme t)
   (sml/setup))
-
-(use-package dracula-theme
-  :config
-  (load-theme 'dracula t))
 
 (use-package git-gutter
   :config
