@@ -50,12 +50,6 @@
 (use-package embark-consult
   :after (embark consult))
 
-(use-package smooth-scrolling
-  :init
-  (setq smooth-scroll-margin 1)
-  :config
-  (smooth-scrolling-mode t))
-
 (use-package magit
   :init
   (setq magit-display-buffer-function #'magit-display-buffer-fullframe-status-v1))
@@ -90,6 +84,8 @@
 (setq transient-history-file (locate-user-emacs-file "tmp/transient-history.el"))
 (setq save-place-file (locate-user-emacs-file "tmp/places"))
 (setq project-list-file (locate-user-emacs-file "tmp/projects"))
+(setq scroll-conservatively 101)
+(setq scroll-margin 1)
 (setq suggest-key-bindings t)
 (setq js-indent-level 2)
 (setq-default indent-tabs-mode nil)
