@@ -1,4 +1,5 @@
 ;;; -*- lexical-binding: t; -*-
+(make-directory (locate-user-emacs-file "tmp") t)
 (require 'package)
 (add-to-list 'package-archives '("melpa" . "https://melpa.org/packages/") t)
 (setopt use-package-always-ensure t)
