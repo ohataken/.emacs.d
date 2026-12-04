@@ -23,7 +23,8 @@
          ("C-x b" . consult-buffer)
          ("M-y" . consult-yank-pop)
          ("M-g g" . consult-goto-line)
-         ("M-g M-g" . consult-goto-line)))
+         ("M-g M-g" . consult-goto-line)
+         ("M-g i" . consult-imenu)))
 
 (use-package consult-ghq)
 
