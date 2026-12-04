@@ -44,6 +44,13 @@
   :config
   (global-auto-revert-mode t))
 
+(use-package saveplace
+  :ensure nil
+  :custom
+  (save-place-file (locate-user-emacs-file "tmp/places"))
+  :config
+  (save-place-mode 1))
+
 (setq create-lockfiles nil)
 (setq make-backup-files nil)
 (setq auto-save-default nil)
@@ -51,13 +58,11 @@
 (setq confirm-kill-emacs 'y-or-n-p)
 (setq debug-on-error t)
 (setq use-short-answers t)
-(save-place-mode 1)
 (setq custom-file (locate-user-emacs-file "tmp/custom.el"))
 (setq recentf-auto-cleanup 'never)
 (setq recentf-save-file (locate-user-emacs-file "tmp/recentf"))
 (recentf-mode)
 (setq transient-history-file (locate-user-emacs-file "tmp/transient-history.el"))
-(setq save-place-file (locate-user-emacs-file "tmp/places"))
 (setq project-list-file (locate-user-emacs-file "tmp/projects"))
 (setq savehist-file (locate-user-emacs-file "tmp/savehist"))
 (savehist-mode 1)
