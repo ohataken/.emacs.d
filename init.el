@@ -30,6 +30,7 @@
   :after (embark consult))
 
 (use-package magit
+  :defer t
   :custom
   (magit-display-buffer-function #'magit-display-buffer-fullframe-status-v1))
 
