@@ -24,6 +24,8 @@
 
 (use-package consult-ghq)
 
+(use-package consult-zoxide)
+
 (use-package embark
   :bind ("C-." . embark-act))
 
