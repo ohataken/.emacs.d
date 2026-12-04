@@ -59,12 +59,6 @@
   :config
   (load-theme 'dracula t))
 
-(use-package smart-mode-line
-  :config
-  (setq sml/theme 'respectful)
-  (setq sml/no-confirm-load-theme t)
-  (sml/setup))
-
 (use-package git-gutter
   :config
   (global-git-gutter-mode +1))
