@@ -59,6 +59,13 @@
   :config
   (recentf-mode))
 
+(use-package savehist
+  :ensure nil
+  :custom
+  (savehist-file (locate-user-emacs-file "tmp/savehist"))
+  :config
+  (savehist-mode 1))
+
 (setq create-lockfiles nil)
 (setq make-backup-files nil)
 (setq auto-save-default nil)
@@ -69,8 +76,6 @@
 (setq custom-file (locate-user-emacs-file "tmp/custom.el"))
 (setq transient-history-file (locate-user-emacs-file "tmp/transient-history.el"))
 (setq project-list-file (locate-user-emacs-file "tmp/projects"))
-(setq savehist-file (locate-user-emacs-file "tmp/savehist"))
-(savehist-mode 1)
 (setq scroll-conservatively 101)
 (setq scroll-margin 1)
 (setq js-indent-level 2)
