@@ -59,7 +59,6 @@
 (savehist-mode 1)
 (setq scroll-conservatively 101)
 (setq scroll-margin 1)
-(setq suggest-key-bindings t)
 (setq js-indent-level 2)
 (setq-default indent-tabs-mode nil)
 (setq-default tab-width 2)
