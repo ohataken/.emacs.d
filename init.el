@@ -80,7 +80,9 @@
   :ensure nil
   :defer t
   :custom
-  (project-list-file (locate-user-emacs-file "tmp/projects")))
+  (project-list-file (locate-user-emacs-file "tmp/projects"))
+  :config
+  (add-to-list 'project-switch-commands '(magit-project-status "Magit" ?m) t))
 
 (setq create-lockfiles nil)
 (setq make-backup-files nil)
