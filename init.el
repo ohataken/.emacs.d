@@ -55,6 +55,8 @@
 (setq transient-history-file (locate-user-emacs-file "tmp/transient-history.el"))
 (setq save-place-file (locate-user-emacs-file "tmp/places"))
 (setq project-list-file (locate-user-emacs-file "tmp/projects"))
+(setq savehist-file (locate-user-emacs-file "tmp/savehist"))
+(savehist-mode 1)
 (setq scroll-conservatively 101)
 (setq scroll-margin 1)
 (setq suggest-key-bindings t)
