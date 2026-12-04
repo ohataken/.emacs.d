@@ -29,6 +29,7 @@
 (use-package vertico-prescient
   :after vertico
   :custom
+  (vertico-prescient-enable-filtering nil)
   (prescient-save-file (locate-user-emacs-file "tmp/prescient-save.el"))
   :config
   (vertico-prescient-mode t)
