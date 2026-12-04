@@ -72,6 +72,12 @@
   :custom
   (transient-history-file (locate-user-emacs-file "tmp/transient-history.el")))
 
+(use-package project
+  :ensure nil
+  :defer t
+  :custom
+  (project-list-file (locate-user-emacs-file "tmp/projects")))
+
 (setq create-lockfiles nil)
 (setq make-backup-files nil)
 (setq auto-save-default nil)
@@ -80,7 +86,6 @@
 (setq debug-on-error t)
 (setq use-short-answers t)
 (setq custom-file (locate-user-emacs-file "tmp/custom.el"))
-(setq project-list-file (locate-user-emacs-file "tmp/projects"))
 (setq scroll-conservatively 101)
 (setq scroll-margin 1)
 (setq js-indent-level 2)
