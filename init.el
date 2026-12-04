@@ -20,7 +20,8 @@
 
 (use-package consult
   :bind (("C-s" . consult-line)
-         ("C-x b" . consult-buffer)))
+         ("C-x b" . consult-buffer)
+         ("M-y" . consult-yank-pop)))
 
 (use-package consult-ghq)
 
