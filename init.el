@@ -24,7 +24,8 @@
          ("M-y" . consult-yank-pop)
          ("M-g g" . consult-goto-line)
          ("M-g M-g" . consult-goto-line)
-         ("M-g i" . consult-imenu)))
+         ("M-g i" . consult-imenu)
+         ("M-s r" . consult-ripgrep)))
 
 (use-package consult-ghq)
 
