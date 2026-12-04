@@ -51,6 +51,14 @@
   :config
   (save-place-mode 1))
 
+(use-package recentf
+  :ensure nil
+  :custom
+  (recentf-auto-cleanup 'never)
+  (recentf-save-file (locate-user-emacs-file "tmp/recentf"))
+  :config
+  (recentf-mode))
+
 (setq create-lockfiles nil)
 (setq make-backup-files nil)
 (setq auto-save-default nil)
@@ -59,9 +67,6 @@
 (setq debug-on-error t)
 (setq use-short-answers t)
 (setq custom-file (locate-user-emacs-file "tmp/custom.el"))
-(setq recentf-auto-cleanup 'never)
-(setq recentf-save-file (locate-user-emacs-file "tmp/recentf"))
-(recentf-mode)
 (setq transient-history-file (locate-user-emacs-file "tmp/transient-history.el"))
 (setq project-list-file (locate-user-emacs-file "tmp/projects"))
 (setq savehist-file (locate-user-emacs-file "tmp/savehist"))
