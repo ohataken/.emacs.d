@@ -39,11 +39,15 @@
   :config
   (global-git-gutter-mode +1))
 
+(use-package autorevert
+  :ensure nil
+  :config
+  (global-auto-revert-mode t))
+
 (setq create-lockfiles nil)
 (setq make-backup-files nil)
 (setq auto-save-default nil)
 (setq auto-save-list-file-prefix nil)
-(global-auto-revert-mode t)
 (setq confirm-kill-emacs 'y-or-n-p)
 (setq debug-on-error t)
 (setq use-short-answers t)
