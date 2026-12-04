@@ -42,6 +42,8 @@
   :init
   (setq magit-display-buffer-function #'magit-display-buffer-fullframe-status-v1))
 
+(load-theme 'modus-vivendi t)
+
 (use-package git-gutter
   :config
   (global-git-gutter-mode +1))
