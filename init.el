@@ -13,15 +13,6 @@
   (completion-styles '(orderless basic))
   (completion-category-overrides '((file (styles partial-completion)))))
 
-(use-package vertico-prescient
-  :after vertico
-  :custom
-  (vertico-prescient-enable-filtering nil)
-  (prescient-save-file (locate-user-emacs-file "tmp/prescient-save.el"))
-  :config
-  (vertico-prescient-mode t)
-  (prescient-persist-mode t))
-
 (use-package marginalia
   :config
   (marginalia-mode t))
