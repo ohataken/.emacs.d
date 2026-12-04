@@ -88,6 +88,7 @@
 (setq debug-on-error t)
 (setq use-short-answers t)
 (setq custom-file (locate-user-emacs-file "tmp/custom.el"))
+(load custom-file t t)
 (setq scroll-conservatively 101)
 (setq scroll-margin 1)
 (setq js-indent-level 2)
