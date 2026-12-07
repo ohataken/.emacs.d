@@ -94,7 +94,7 @@
 (setopt use-short-answers t)
 (setopt custom-file (locate-user-emacs-file "tmp/custom.el"))
 (load custom-file t t)
-(setq scroll-conservatively 101)
+(setopt scroll-conservatively 101)
 (setq scroll-margin 1)
 (setq js-indent-level 2)
 (setq-default indent-tabs-mode nil)
