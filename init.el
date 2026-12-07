@@ -89,7 +89,7 @@
 (setopt make-backup-files nil)
 (setopt auto-save-default nil)
 (setopt auto-save-list-file-prefix nil)
-(setq confirm-kill-emacs 'y-or-n-p)
+(setopt confirm-kill-emacs 'y-or-n-p)
 (setq debug-on-error t)
 (setq use-short-answers t)
 (setq custom-file (locate-user-emacs-file "tmp/custom.el"))
