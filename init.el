@@ -95,7 +95,7 @@
 (setopt custom-file (locate-user-emacs-file "tmp/custom.el"))
 (load custom-file t t)
 (setopt scroll-conservatively 101)
-(setq scroll-margin 1)
+(setopt scroll-margin 1)
 (setq js-indent-level 2)
 (setq-default indent-tabs-mode nil)
 (setq-default tab-width 2)
