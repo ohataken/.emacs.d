@@ -11,6 +11,7 @@
 (setopt auto-save-default nil)
 (setopt auto-save-list-file-prefix nil)
 (setopt confirm-kill-emacs 'y-or-n-p)
+(setopt use-short-answers t)
 
 (use-package vertico
   :config
@@ -94,7 +95,6 @@
   (add-to-list 'project-switch-commands '(magit-project-status "Magit" ?m) t))
 
 (setopt debug-on-error t)
-(setopt use-short-answers t)
 (setopt scroll-conservatively 101)
 (setopt scroll-margin 1)
 (setopt js-indent-level 2)
