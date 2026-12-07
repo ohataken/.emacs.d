@@ -87,7 +87,7 @@
 
 (setopt create-lockfiles nil)
 (setopt make-backup-files nil)
-(setq auto-save-default nil)
+(setopt auto-save-default nil)
 (setq auto-save-list-file-prefix nil)
 (setq confirm-kill-emacs 'y-or-n-p)
 (setq debug-on-error t)
