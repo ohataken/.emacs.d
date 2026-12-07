@@ -13,6 +13,7 @@
 (setopt confirm-kill-emacs 'y-or-n-p)
 (setopt use-short-answers t)
 (setopt scroll-conservatively 101)
+(setopt scroll-margin 1)
 
 (use-package vertico
   :config
@@ -96,7 +97,6 @@
   (add-to-list 'project-switch-commands '(magit-project-status "Magit" ?m) t))
 
 (setopt debug-on-error t)
-(setopt scroll-margin 1)
 (setopt js-indent-level 2)
 (setopt indent-tabs-mode nil)
 (setopt tab-width 2)
