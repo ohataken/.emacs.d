@@ -1,6 +1,7 @@
 ;;; -*- lexical-binding: t; -*-
 
 (make-directory (locate-user-emacs-file "tmp") t)
+(setopt custom-file (locate-user-emacs-file "tmp/custom.el"))
 (require 'package)
 (add-to-list 'package-archives '("melpa" . "https://melpa.org/packages/") t)
 (setopt use-package-always-ensure t)
@@ -93,7 +94,6 @@
 (setopt confirm-kill-emacs 'y-or-n-p)
 (setopt debug-on-error t)
 (setopt use-short-answers t)
-(setopt custom-file (locate-user-emacs-file "tmp/custom.el"))
 (load custom-file t t)
 (setopt scroll-conservatively 101)
 (setopt scroll-margin 1)
