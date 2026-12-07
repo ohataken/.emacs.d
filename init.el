@@ -18,6 +18,7 @@
 (setopt tab-width 2)
 (setopt truncate-lines t)
 (setopt inhibit-startup-screen t)
+(setopt xterm-set-window-title t)
 
 (use-package vertico
   :config
@@ -102,5 +103,4 @@
 
 (setopt debug-on-error t)
 (setopt js-indent-level 2)
-(setopt xterm-set-window-title t)
 (setopt frame-title-format "%b")
