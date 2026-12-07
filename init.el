@@ -49,6 +49,12 @@
   :config
   (savehist-mode 1))
 
+(use-package transient
+  :ensure nil
+  :defer t
+  :custom
+  (transient-history-file (locate-user-emacs-file "tmp/transient-history.el")))
+
 (use-package vertico
   :config
   (vertico-mode t))
@@ -86,12 +92,6 @@
 (use-package git-gutter
   :config
   (global-git-gutter-mode +1))
-
-(use-package transient
-  :ensure nil
-  :defer t
-  :custom
-  (transient-history-file (locate-user-emacs-file "tmp/transient-history.el")))
 
 (use-package project
   :ensure nil
