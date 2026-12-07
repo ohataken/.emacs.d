@@ -27,6 +27,13 @@
   :config
   (global-auto-revert-mode t))
 
+(use-package saveplace
+  :ensure nil
+  :custom
+  (save-place-file (locate-user-emacs-file "tmp/places"))
+  :config
+  (save-place-mode 1))
+
 (use-package vertico
   :config
   (vertico-mode t))
@@ -64,13 +71,6 @@
 (use-package git-gutter
   :config
   (global-git-gutter-mode +1))
-
-(use-package saveplace
-  :ensure nil
-  :custom
-  (save-place-file (locate-user-emacs-file "tmp/places"))
-  :config
-  (save-place-mode 1))
 
 (use-package recentf
   :ensure nil
