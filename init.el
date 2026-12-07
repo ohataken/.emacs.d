@@ -99,7 +99,7 @@
 (setopt js-indent-level 2)
 (setopt indent-tabs-mode nil)
 (setopt tab-width 2)
-(setq-default truncate-lines t)
+(setopt truncate-lines t)
 (setq inhibit-startup-screen t)
 (setopt xterm-set-window-title t)
 (setopt frame-title-format "%b")
