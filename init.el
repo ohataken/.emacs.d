@@ -96,7 +96,7 @@
 (load custom-file t t)
 (setopt scroll-conservatively 101)
 (setopt scroll-margin 1)
-(setq js-indent-level 2)
+(setopt js-indent-level 2)
 (setq-default indent-tabs-mode nil)
 (setq-default tab-width 2)
 (setq-default truncate-lines t)
