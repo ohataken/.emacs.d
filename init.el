@@ -34,6 +34,14 @@
   :config
   (save-place-mode 1))
 
+(use-package recentf
+  :ensure nil
+  :custom
+  (recentf-auto-cleanup 'never)
+  (recentf-save-file (locate-user-emacs-file "tmp/recentf"))
+  :config
+  (recentf-mode))
+
 (use-package vertico
   :config
   (vertico-mode t))
@@ -71,14 +79,6 @@
 (use-package git-gutter
   :config
   (global-git-gutter-mode +1))
-
-(use-package recentf
-  :ensure nil
-  :custom
-  (recentf-auto-cleanup 'never)
-  (recentf-save-file (locate-user-emacs-file "tmp/recentf"))
-  :config
-  (recentf-mode))
 
 (use-package savehist
   :ensure nil
