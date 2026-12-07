@@ -98,7 +98,7 @@
 (setopt scroll-margin 1)
 (setopt js-indent-level 2)
 (setopt indent-tabs-mode nil)
-(setq-default tab-width 2)
+(setopt tab-width 2)
 (setq-default truncate-lines t)
 (setq inhibit-startup-screen t)
 (setopt xterm-set-window-title t)
