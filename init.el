@@ -85,7 +85,7 @@
   :config
   (add-to-list 'project-switch-commands '(magit-project-status "Magit" ?m) t))
 
-(setq create-lockfiles nil)
+(setopt create-lockfiles nil)
 (setq make-backup-files nil)
 (setq auto-save-default nil)
 (setq auto-save-list-file-prefix nil)
