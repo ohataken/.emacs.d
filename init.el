@@ -102,3 +102,4 @@
 (setq-default truncate-lines t)
 (setq inhibit-startup-screen t)
 (setopt xterm-set-window-title t)
+(setopt frame-title-format "%b")
