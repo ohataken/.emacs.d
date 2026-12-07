@@ -92,7 +92,7 @@
 (setopt confirm-kill-emacs 'y-or-n-p)
 (setopt debug-on-error t)
 (setopt use-short-answers t)
-(setq custom-file (locate-user-emacs-file "tmp/custom.el"))
+(setopt custom-file (locate-user-emacs-file "tmp/custom.el"))
 (load custom-file t t)
 (setq scroll-conservatively 101)
 (setq scroll-margin 1)
