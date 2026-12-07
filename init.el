@@ -100,6 +100,6 @@
 (setopt indent-tabs-mode nil)
 (setopt tab-width 2)
 (setopt truncate-lines t)
-(setq inhibit-startup-screen t)
+(setopt inhibit-startup-screen t)
 (setopt xterm-set-window-title t)
 (setopt frame-title-format "%b")
