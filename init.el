@@ -22,6 +22,11 @@
 (setopt frame-title-format "%b")
 (load-theme 'modus-vivendi t)
 
+(use-package autorevert
+  :ensure nil
+  :config
+  (global-auto-revert-mode t))
+
 (use-package vertico
   :config
   (vertico-mode t))
@@ -59,11 +64,6 @@
 (use-package git-gutter
   :config
   (global-git-gutter-mode +1))
-
-(use-package autorevert
-  :ensure nil
-  :config
-  (global-auto-revert-mode t))
 
 (use-package saveplace
   :ensure nil
