@@ -91,7 +91,7 @@
 (setopt auto-save-list-file-prefix nil)
 (setopt confirm-kill-emacs 'y-or-n-p)
 (setopt debug-on-error t)
-(setq use-short-answers t)
+(setopt use-short-answers t)
 (setq custom-file (locate-user-emacs-file "tmp/custom.el"))
 (load custom-file t t)
 (setq scroll-conservatively 101)
