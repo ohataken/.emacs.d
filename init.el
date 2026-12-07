@@ -97,7 +97,7 @@
 (setopt scroll-conservatively 101)
 (setopt scroll-margin 1)
 (setopt js-indent-level 2)
-(setq-default indent-tabs-mode nil)
+(setopt indent-tabs-mode nil)
 (setq-default tab-width 2)
 (setq-default truncate-lines t)
 (setq inhibit-startup-screen t)
