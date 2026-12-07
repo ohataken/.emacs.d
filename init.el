@@ -14,6 +14,7 @@
 (setopt use-short-answers t)
 (setopt scroll-conservatively 101)
 (setopt scroll-margin 1)
+(setopt indent-tabs-mode nil)
 
 (use-package vertico
   :config
@@ -98,7 +99,6 @@
 
 (setopt debug-on-error t)
 (setopt js-indent-level 2)
-(setopt indent-tabs-mode nil)
 (setopt tab-width 2)
 (setopt truncate-lines t)
 (setopt inhibit-startup-screen t)
