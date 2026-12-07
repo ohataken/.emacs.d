@@ -20,6 +20,7 @@
 (setopt inhibit-startup-screen t)
 (setopt xterm-set-window-title t)
 (setopt frame-title-format "%b")
+(load-theme 'modus-vivendi t)
 
 (use-package vertico
   :config
@@ -54,8 +55,6 @@
   :defer t
   :custom
   (magit-display-buffer-function #'magit-display-buffer-fullframe-status-v1))
-
-(load-theme 'modus-vivendi t)
 
 (use-package git-gutter
   :config
