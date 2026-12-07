@@ -42,6 +42,13 @@
   :config
   (recentf-mode))
 
+(use-package savehist
+  :ensure nil
+  :custom
+  (savehist-file (locate-user-emacs-file "tmp/savehist"))
+  :config
+  (savehist-mode 1))
+
 (use-package vertico
   :config
   (vertico-mode t))
@@ -79,13 +86,6 @@
 (use-package git-gutter
   :config
   (global-git-gutter-mode +1))
-
-(use-package savehist
-  :ensure nil
-  :custom
-  (savehist-file (locate-user-emacs-file "tmp/savehist"))
-  :config
-  (savehist-mode 1))
 
 (use-package transient
   :ensure nil
