@@ -55,6 +55,14 @@
   :custom
   (transient-history-file (locate-user-emacs-file "tmp/transient-history.el")))
 
+(use-package project
+  :ensure nil
+  :defer t
+  :custom
+  (project-list-file (locate-user-emacs-file "tmp/projects"))
+  :config
+  (add-to-list 'project-switch-commands '(magit-project-status "Magit" ?m) t))
+
 (use-package vertico
   :config
   (vertico-mode t))
@@ -92,14 +100,6 @@
 (use-package git-gutter
   :config
   (global-git-gutter-mode +1))
-
-(use-package project
-  :ensure nil
-  :defer t
-  :custom
-  (project-list-file (locate-user-emacs-file "tmp/projects"))
-  :config
-  (add-to-list 'project-switch-commands '(magit-project-status "Magit" ?m) t))
 
 (setopt debug-on-error t)
 (setopt js-indent-level 2)
