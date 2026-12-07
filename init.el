@@ -9,6 +9,7 @@
 (setopt create-lockfiles nil)
 (setopt make-backup-files nil)
 (setopt auto-save-default nil)
+(setopt auto-save-list-file-prefix nil)
 
 (use-package vertico
   :config
@@ -91,7 +92,6 @@
   :config
   (add-to-list 'project-switch-commands '(magit-project-status "Magit" ?m) t))
 
-(setopt auto-save-list-file-prefix nil)
 (setopt confirm-kill-emacs 'y-or-n-p)
 (setopt debug-on-error t)
 (setopt use-short-answers t)
