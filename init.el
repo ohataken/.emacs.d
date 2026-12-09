@@ -53,7 +53,8 @@
   :ensure nil
   :defer t
   :custom
-  (transient-history-file (locate-user-emacs-file "tmp/transient-history.el")))
+  (transient-history-file (locate-user-emacs-file "tmp/transient-history.el"))
+  (transient-values-file (locate-user-emacs-file "tmp/transient-values.el")))
 
 (use-package project
   :ensure nil
