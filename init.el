@@ -86,7 +86,13 @@
 
 (use-package consult-ghq
   :custom
-  (consult-ghq-find-function #'dired))
+  (consult-ghq-find-function #'dired)
+  :config
+  (defun consult-ghq-magit-status ()
+    "Select a ghq repository with consult and open `magit-status' on it."
+    (interactive)
+    (let ((consult-ghq-switch-project-function #'magit-status))
+      (consult-ghq-switch-project))))
 
 (use-package consult-zoxide)
 
