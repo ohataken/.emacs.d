@@ -84,7 +84,9 @@
          ("C-x b" . consult-buffer)
          ("M-y" . consult-yank-pop)))
 
-(use-package consult-ghq)
+(use-package consult-ghq
+  :custom
+  (consult-ghq-find-function #'dired))
 
 (use-package consult-zoxide)
 
