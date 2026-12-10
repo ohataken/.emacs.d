@@ -86,7 +86,7 @@
 
 (use-package consult-ghq
   :custom
-  (consult-ghq-find-function #'dired))
+  (consult-ghq-find-function #'magit-status))
 
 (use-package consult-zoxide)
 
